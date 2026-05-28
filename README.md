@@ -1,4 +1,4 @@
-# Hono + Cloudflare Workersを学ぶためのTODOアプリプロジェクト
+# Learning project for Hono and Cloudflare Workers
 
 ## やりたいこと
 
