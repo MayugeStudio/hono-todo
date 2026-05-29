@@ -2,7 +2,14 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "hono-todo",
   "main": "src/index.ts",
-  "compatibility_date": "2026-05-28"
+  "compatibility_date": "2026-05-28",
+  "d1_databases": [
+    {
+      "binding": "hono_todo_db",
+      "database_name": "hono-todo-db",
+      "database_id": "a977429e-db6f-4d7c-ad1c-34c17f6f5c43"
+    }
+  ]
   // "compatibility_flags": [
   //   "nodejs_compat"
   // ],
